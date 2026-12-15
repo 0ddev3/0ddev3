@@ -1,43 +1,44 @@
-# Yvette Boyd  
-Aspiring IT Support & Networking Technician
+# Hey, I'm Yvette!
 
-Hello! I'm Yvette — passionate about troubleshooting, networking fundamentals, and building hands‑on IT projects that strengthen my technical foundation.
+I'm a Computer Science student graduating in May 2027 with an interest in cybersecurity.
 
----
+I've always been curious about technology and what goes on behind the scenes of the digital world. Through my coursework, I've taken a particular interest in digital forensics, networking, and security operations.
 
-## Skills
-- **IT & Technical Skills:** Wireshark, Command Line (CMD, PowerShell, Linux), Virtual Machines  
-- **Programming:** Java, Python (beginner)  
-- **Web:** HTML, CSS  
-- **Professional Skills:** Communication, Customer Support Mindset, Attention to Detail  
+I'm still figuring out where I want to specialize, but for now, I'm focused on getting more hands-on experience and putting what I've learned into practice.
 
----
+## Tools I've Worked With
 
-## Currently Learning
-- Software engineering fundamentals  
-- Python programming  
-- Git and version control workflows  
-- Penetration testing basics  
-- CompTIA A+ concepts (hardware, OS, troubleshooting, networking)
+- **Forensics & Networking:** Autopsy, HxD, Wireshark
+- **Systems:** Windows, Linux Mint, PowerShell, Bash
+- **Programming:** Java, Python
+- **Development:** Git, GitHub, React, HTML, Tailwindcss
 
----
+## Coursework & Concepts
 
-## Projects
-A few of the projects I’m working on:
+- **Digital Forensics:** Data acquisition, hashing, file recovery, metadata analysis, and evidence handling
+- **Networking:** OSI model, TCP/IP, DNS, DHCP, and network protocols
+- **Computer Science:** Data structures, algorithms, computer architecture, and digital logic
 
-- **MarvelVsDC-Simulation (Java)** — OOP-based battle simulator  
-- **FSCrecurse (Java)** — Recursion and algorithm practice  
-- **MarvelVsDcFX (JavaFX)** — Visual version of the simulator  
-- **PyGame Project (Python)** — Game loop, sprites, collision  
-- **REST_API (Python)** — Basic API routing and JSON handling  
-- **End2Friends (Collab Repo)** — Team-based Git workflow  
-- **Networking Labs** — Traceroute, Wireshark packet analysis, and more coming soon  
+## Certification Goals
 
----
+- CompTIA Network+ — Currently studying
+- CompTIA Security+ — Up next
+
+## Projects & Labs
+
+### Cybersecurity & Networking
+- Deleted Partition Recovery Using Autopsy
+- File Integrity Verification Using Hashing
+- Wireshark Packet Analysis
+
+### Software Development
+- **PokéDecks** — Senior group project built with Next.js and Supabase
+- **MarvelVsDC-Simulation** — Java battle simulator
+- **FSCrecurse** — Recursion and algorithm practice
+- **MarvelVsDcFX** — JavaFX version of the battle simulator
+- **PyGame Project** — Python game development
+- **REST_API** — API routing and JSON handling
 
 ## Get in Touch
-Feel free to reach out if you'd like to collaborate or talk tech!
 
-- **Email:** ev3boyd@gmail.com  
-- **LinkedIn:** https://www.linkedin.com/in/yvette-boyd-549402256/  
-- **GitHub:** https://github.com/0ddev3
+[LinkedIn](https://www.linkedin.com/in/yvette-boyd-549402256/) | [Email](mailto:ev3boyd@gmail.com)
